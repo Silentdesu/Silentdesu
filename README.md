@@ -8,7 +8,7 @@
   </a>
 </p> -->
 
-<h1 align="center">Portfolio & Social Links</h1>
+<h3 align="center">Portfolio & Social Links</h3>
 
 <p align="center">
   
